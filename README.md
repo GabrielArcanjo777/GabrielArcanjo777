@@ -1,6 +1,6 @@
 # Gabriel Arcanjo
 
-Aprovado para **Tecnologia em Sistemas de Computação (UFF/CEDERJ)**, com ingresso previsto para 2027. Técnico em **Informática para Internet pelo IFRJ**. Tenho interesse em desenvolvimento de software, suporte, infraestrutura e cloud.
+Técnico em **Informática para Internet pelo IFRJ**. Tenho interesse em desenvolvimento de software, suporte, infraestrutura e cloud.
 
 ---
 
