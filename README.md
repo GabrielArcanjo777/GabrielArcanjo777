@@ -1,6 +1,6 @@
 # Gabriel Arcanjo
 
-Técnico em Informática pelo IFRJ, estudante de Sistemas de Computação na UFF e **AWS Certified AI Practitioner**. Rio de Janeiro.
+Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Computação na UFF e **AWS Certified AI Practitioner**. Rio de Janeiro.
 
 Busco **estágio em cloud, IA, dados ou desenvolvimento**.
 
