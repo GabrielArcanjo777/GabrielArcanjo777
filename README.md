@@ -2,8 +2,6 @@
 
 Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Computação na UFF e **AWS Certified AI Practitioner**. Rio de Janeiro.
 
-Busco **estágio em cloud, IA, dados ou desenvolvimento**.
-
 ## Certificação
 
 **[AWS Certified AI Practitioner](https://www.credly.com/badges/d84ade33-62a8-4a5a-8f85-d61a25050f10)** · dez/2026, válida até dez/2029
