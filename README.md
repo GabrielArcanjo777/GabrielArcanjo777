@@ -1,55 +1,54 @@
 # Gabriel Arcanjo
 
-Técnico em **Informática para Internet pelo IFRJ**. Tenho interesse em desenvolvimento de software, suporte, infraestrutura e cloud.
+Técnico em Informática pelo IFRJ, estudante de Sistemas de Computação na UFF e **AWS Certified AI Practitioner**. Rio de Janeiro.
 
----
+Busco **estágio em cloud, IA, dados ou desenvolvimento**.
 
-## Sobre
+## Certificação
 
-Tenho experiência em suporte de TI em ambiente corporativo e venho ampliando essa base com desenvolvimento de software, automação e infraestrutura. Gosto de documentar decisões, testar o que construo e deixar claras as limitações de cada projeto.
+**[AWS Certified AI Practitioner](https://www.credly.com/badges/d84ade33-62a8-4a5a-8f85-d61a25050f10)** · dez/2026, válida até dez/2029
 
-Uso ferramentas de IA como apoio ao desenvolvimento, mantendo revisão humana sobre código, decisões e resultados.
+## Certificados de cursos
 
-**Busco estágio em TI** nas áreas de desenvolvimento, suporte, infraestrutura ou cloud.
-
-## Tecnologias e práticas
-
-- **Python:** APIs com FastAPI, automação e testes com pytest
-- **TypeScript e JavaScript:** Next.js e React
-- **Kotlin:** desenvolvimento Android com Jetpack Compose
-- **Infraestrutura:** Linux, Docker, Active Directory e Zabbix
-- **Engenharia:** Git, testes automatizados, documentação e CI com GitHub Actions
+- **Google Cloud:** Cloud Computing Foundations
+- **Google IT Support (Coursera):** Technical Support Fundamentals · The Bits and Bytes of Computer Networking · Operating Systems and You · Foundations of Cybersecurity
+- **DIO:** 12 certificados da formação Microsoft Azure
 
 ## Experiência
 
 **Seadrill — Aprendiz de TI** · dez/2024–nov/2026  
-Suporte a usuários em ambiente corporativo, controle de ativos, automação de rotinas internas e documentação de procedimentos.
+- Suporte N1 remoto e presencial (Microsoft 365, VPN, certificados digitais, rede e hardware) numa operação que atende a Petrobras.
+- Controle de ativos no SharePoint e preparação dos equipamentos enviados às sondas.
+- Scripts em Python que automatizaram os termos de responsabilidade e os relatórios de inventário.
 
 ## Formação
 
-**Universidade Federal Fluminense (UFF) / CEDERJ**  
-Tecnologia em Sistemas de Computação — ingresso previsto para 2027
-
-**Instituto Federal do Rio de Janeiro (IFRJ)**  
-Técnico em Informática para Internet — concluído
+**UFF / CEDERJ** — Tecnologia em Sistemas de Computação · início em 2027  
+**Infnet** — Engenharia da Computação · 2026, média 97,9/100 em Python e SQL e em C#  
+**IFRJ** — Técnico em Informática para Internet · 2022–2023, concluído
 
 ## Projetos
 
-**[cyberalerta-guardian](https://github.com/GabrielArcanjo777/cyberalerta-guardian)**  
-Analisa mensagens de um WhatsApp autorizado em busca de sinais de golpe e alerta um contato de confiança. Regras determinísticas decidem; o LLM roda apenas em modo sombra. Inclui FastAPI, Next.js, Android (Kotlin) e Tauri, com CI para pytest, Ruff, Playwright e testes Android.
+**[cyberalerta-guardian](https://github.com/GabrielArcanjo777/cyberalerta-guardian)** · FastAPI · Next.js · Kotlin · Tauri  
+Lê mensagens de um WhatsApp autorizado, procura sinais de golpe e avisa um contato de confiança. Quem decide são regras determinísticas; o LLM roda só em modo sombra. CI com pytest, Ruff, Playwright e testes Android.
 
-**[b2bflow-python-supabase-zapi-mvp](https://github.com/GabrielArcanjo777/b2bflow-python-supabase-zapi-mvp)**  
-Worker em Python que envia mensagens a contatos autorizados via Supabase e Z-API sem duplicidade. Usa dry run por padrão, idempotência por tabela de entregas e novas tentativas apenas quando é seguro repeti-las.
+**[b2bflow-python-supabase-zapi-mvp](https://github.com/GabrielArcanjo777/b2bflow-python-supabase-zapi-mvp)** · Python · Supabase · Z-API  
+Worker que envia mensagens a contatos autorizados sem duplicar envio: dry run por padrão, idempotência por tabela de entregas e nova tentativa só quando é seguro repetir.
 
-**[dio-azure-resumos](https://github.com/GabrielArcanjo777/dio-azure-resumos)**  
-Resumos da formação Microsoft Azure da DIO e um validador de documentação com execução no GitHub Actions e testes próprios.
+**[dio-azure-resumos](https://github.com/GabrielArcanjo777/dio-azure-resumos)** · Azure · Python · GitHub Actions  
+Resumos da formação Microsoft Azure da DIO, com um validador de documentação que roda a cada push.
 
-Os projetos mantêm documentação de arquitetura, decisões, histórico e limitações — inclusive o que ainda não funciona.
+## Stack
+
+**Linguagens:** Python, Java, SQL, C#, TypeScript, Kotlin  
+**Cloud e IA:** AWS (Bedrock, SageMaker), Azure, Google Cloud  
+**Infra:** Linux, Docker, Active Directory, Zabbix, redes TCP/IP  
+**Ferramentas:** Git, GitHub Actions, FastAPI, Next.js, pytest
 
 ## Reconhecimentos
 
-- **Finalista** do XI Concurso Literário Prof. Arnaldo Niskier (CIEE Rio / Academia Brasileira de Letras), entre 100 finalistas de mais de 2.300 inscritos.
-- **Participante** da Imersão Vem pra Globo (1ª edição), em jul/2026, com foco em IA aplicada, inovação e carreira.
+- Finalista do XI Concurso Literário Prof. Arnaldo Niskier (CIEE Rio / Academia Brasileira de Letras): 100 finalistas entre mais de 2.300 inscritos.
+- Imersão Vem pra Globo, 1ª edição (2026).
 
 ---
 
