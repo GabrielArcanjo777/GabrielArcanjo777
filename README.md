@@ -28,13 +28,13 @@ Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Compu
 ## Projetos
 
 **[taxlens](https://github.com/GabrielArcanjo777/taxlens)** · Python · SQLite · Open Finance  
-Mostra no terminal quanto você pagou de imposto no ano: junta as compras do banco, as notas fiscais (NFC-e) e o contracheque. Total, % do salário e dias trabalhando pro governo. Tudo local, 85 testes.
+Mostra no terminal quanto você pagou de imposto no ano: junta as compras do banco, as notas fiscais (NFC-e) e o contracheque. Total, % do salário e dias trabalhando pro governo. Tudo local, 121 testes.
 
 **[contextforge-agent](https://github.com/GabrielArcanjo777/contextforge-agent)** · Python · SQLite · LLM  
-Memória persistente para agente de IA: a cada pergunta monta só o contexto relevante dentro de um orçamento de tokens. Roteador por regras responde o que não precisa de modelo. 26 testes, sem dependências.
+Memória persistente para agente de IA: a cada pergunta monta só o contexto relevante dentro de um orçamento de tokens. Roteador por regras responde o que não precisa de modelo. 77 testes, sem dependências.
 
 **[ControlDeck](https://github.com/GabrielArcanjo777/ControlDeck)** · Node · Playwright · Windows UI Automation  
-Automação de navegador e desktop que só age se o alvo for exatamente o esperado: observa, confere, recheca o elemento e valida a mudança. 45 testes.
+Automação de navegador e desktop que só age se o alvo for exatamente o esperado: observa, confere, recheca o elemento e valida a mudança. 66 testes.
 
 **[java-coach-ide](https://github.com/GabrielArcanjo777/java-coach-ide)** · Java · C# · Node  
 Mini-IDE no navegador para exercícios de Java: compila, roda e dá pistas sobre o erro sem entregar a resposta.
