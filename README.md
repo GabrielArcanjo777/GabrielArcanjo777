@@ -27,11 +27,14 @@ Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Compu
 
 ## Projetos
 
-**[taxlens](https://github.com/GabrielArcanjo777/taxlens)** · Python · SQLite · Open Finance  
-Mostra no terminal quanto você pagou de imposto no ano: junta as compras do banco, as notas fiscais (NFC-e) e o contracheque. Total, % do salário e dias trabalhando pro governo. Tudo local, 127 testes. [Fazer a conta no navegador](https://gabrielarcanjo777.github.io/taxlens/)
+**NEXUS** · Python · SQLite · GitHub Actions  
+Aplicativo de desktop que guarda as decisões de um projeto e leva junto para qualquer IA: Claude, ChatGPT, Gemini e outras. Medi em 8 perguntas, alternando dois modelos do Claude: 33 de 34 pontos certos com ele, 9 sem as anotações. Tem pacote para Windows, macOS e Linux, e os dados ficam no computador da pessoa. Código privado; nasceu do contextforge-agent, logo abaixo, que é aberto.
 
 **[contextforge-agent](https://github.com/GabrielArcanjo777/contextforge-agent)** · Python · SQLite · LLM  
 Memória persistente para agente de IA: a cada pergunta monta só o contexto relevante dentro de um orçamento de tokens. Roteador por regras responde o que não precisa de modelo. 77 testes, sem dependências. [Testar no navegador](https://gabrielarcanjo777.github.io/contextforge-agent/)
+
+**[taxlens](https://github.com/GabrielArcanjo777/taxlens)** · Python · SQLite · Open Finance  
+Mostra no terminal quanto você pagou de imposto no ano: junta as compras do banco, as notas fiscais (NFC-e) e o contracheque. Total, % do salário e dias trabalhando pro governo. Tudo local, 127 testes. [Fazer a conta no navegador](https://gabrielarcanjo777.github.io/taxlens/)
 
 **[ControlDeck](https://github.com/GabrielArcanjo777/ControlDeck)** · Node · Playwright · Windows UI Automation  
 Automação de navegador e desktop que só age se o alvo for exatamente o esperado: observa, confere, recheca o elemento e valida a mudança. 66 testes.
