@@ -28,7 +28,7 @@ Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Compu
 ## Projetos
 
 **NEXUS** · Python · SQLite · GitHub Actions  
-Aplicativo de desktop que guarda as decisões de um projeto e leva junto para qualquer IA: Claude, ChatGPT, Gemini e outras. Medi em 8 perguntas, trocando de IA a cada uma: 33 de 34 pontos certos com ele, 9 sem as anotações. Roda no Windows, no macOS e no Linux, com os dados no computador da pessoa. Código privado; nasceu do contextforge-agent, logo abaixo, que é aberto.
+Aplicativo de desktop que guarda as decisões de um projeto e leva junto para qualquer IA: Claude, ChatGPT, Gemini e outras. Medi em 8 perguntas, alternando dois modelos do Claude: 33 de 34 pontos certos com ele, 9 sem as anotações. Tem pacote para Windows, macOS e Linux, e os dados ficam no computador da pessoa. Código privado; nasceu do contextforge-agent, logo abaixo, que é aberto.
 
 **[contextforge-agent](https://github.com/GabrielArcanjo777/contextforge-agent)** · Python · SQLite · LLM  
 Memória persistente para agente de IA: a cada pergunta monta só o contexto relevante dentro de um orçamento de tokens. Roteador por regras responde o que não precisa de modelo. 77 testes, sem dependências. [Testar no navegador](https://gabrielarcanjo777.github.io/contextforge-agent/)
