@@ -30,6 +30,9 @@ Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Compu
 **NEXUS** · Python · SQLite · GitHub Actions  
 Aplicativo de desktop que guarda as decisões de um projeto e leva junto para qualquer IA: Claude, ChatGPT, Gemini e outras. Medi em 8 perguntas, alternando dois modelos do Claude: 33 de 34 pontos certos com ele, 9 sem as anotações. Tem pacote para Windows, macOS e Linux, e os dados ficam no computador da pessoa. Código privado; nasceu do contextforge-agent, logo abaixo, que é aberto.
 
+**[CyberAlerta Guardian](https://github.com/GabrielArcanjo777/cyberalerta-guardian)** · Kotlin · Python · FastAPI · Next.js  
+Mostra o que numa mensagem de WhatsApp costuma ser golpe, antes do Pix. Tem site, app Android que lê a notificação e avisa na hora, sem permissão de internet, e um painel para cuidar de outra pessoa. As mesmas regras em três linguagens, conferidas em 332 mensagens. [Testar no navegador](https://gabrielarcanjo777.github.io/cyberalerta-guardian/)
+
 **[contextforge-agent](https://github.com/GabrielArcanjo777/contextforge-agent)** · Python · SQLite · LLM  
 Memória persistente para agente de IA: a cada pergunta monta só o contexto relevante dentro de um orçamento de tokens. Roteador por regras responde o que não precisa de modelo. 77 testes, sem dependências. [Testar no navegador](https://gabrielarcanjo777.github.io/contextforge-agent/)
 
