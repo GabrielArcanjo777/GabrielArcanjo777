@@ -27,17 +27,23 @@ Técnico em Informática para Internet pelo IFRJ, estudante de Sistemas de Compu
 
 ## Projetos
 
+**NEXUS** · Python · SQLite · GitHub Actions  
+Aplicativo de desktop que guarda as decisões de um projeto e leva junto para qualquer IA: Claude, ChatGPT, Gemini e outras. Medi em 8 perguntas, trocando de IA a cada uma: 33 de 34 pontos certos com ele, 9 sem as anotações. Roda no Windows, no macOS e no Linux, com os dados no computador da pessoa. Código privado; nasceu do contextforge-agent, logo abaixo, que é aberto.
+
+**[contextforge-agent](https://github.com/GabrielArcanjo777/contextforge-agent)** · Python · SQLite · LLM  
+Memória persistente para agente de IA: a cada pergunta monta só o contexto relevante dentro de um orçamento de tokens. Roteador por regras responde o que não precisa de modelo. 77 testes, sem dependências. [Testar no navegador](https://gabrielarcanjo777.github.io/contextforge-agent/)
+
 **[taxlens](https://github.com/GabrielArcanjo777/taxlens)** · Python · SQLite · Open Finance  
 Mostra no terminal quanto você pagou de imposto no ano: junta as compras do banco, as notas fiscais (NFC-e) e o contracheque. Total, % do salário e dias trabalhando pro governo. Tudo local, 127 testes. [Fazer a conta no navegador](https://gabrielarcanjo777.github.io/taxlens/)
-
-**[NEXUS](https://gabrielarcanjo777.github.io/contextforge-agent/nexus/)** · Python · SQLite · Claude · ChatGPT  
-Aplicativo que guarda as decisões de um projeto e leva só o que importa para o Claude ou o ChatGPT: dá para trocar de IA no meio e a conversa continua. Código privado; nasceu do [contextforge-agent](https://github.com/GabrielArcanjo777/contextforge-agent), que é aberto.
 
 **[ControlDeck](https://github.com/GabrielArcanjo777/ControlDeck)** · Node · Playwright · Windows UI Automation  
 Automação de navegador e desktop que só age se o alvo for exatamente o esperado: observa, confere, recheca o elemento e valida a mudança. 66 testes.
 
 **[java-coach-ide](https://github.com/GabrielArcanjo777/java-coach-ide)** · Java · C# · Node  
 Mini-IDE no navegador para exercícios de Java: compila, roda e dá pistas sobre o erro sem entregar a resposta. [Usar no navegador](https://gabrielarcanjo777.github.io/java-coach-ide/)
+
+**[b2bflow-python-supabase-zapi-mvp](https://github.com/GabrielArcanjo777/b2bflow-python-supabase-zapi-mvp)** · Python · Supabase · Z-API  
+Worker que envia mensagens a contatos autorizados sem duplicar envio: dry run por padrão, idempotência por tabela de entregas e nova tentativa só quando é seguro repetir.
 
 **[dio-azure-resumos](https://github.com/GabrielArcanjo777/dio-azure-resumos)** · Azure · Python · GitHub Actions  
 Resumos da formação Microsoft Azure da DIO, com um validador de documentação que roda a cada push.
