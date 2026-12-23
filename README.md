@@ -21,8 +21,8 @@ Técnico em Informática para Internet pelo IFRJ, aprovado em Sistemas de Comput
 
 ## Formação
 
-**UFF / CEDERJ** — Tecnologia em Sistemas de Computação · início em 2027  
-**Infnet** — Engenharia da Computação · 2026, média 97,9/100 em Python e SQL e em C#  
+**UFF / CEDERJ** — Tecnologia em Sistemas de Computação · início em 2027, formatura prevista para jul/2029  
+**Infnet** — Engenharia da Computação · até o 2º semestre, em 2026, média 97,9/100 em Python e SQL e em C#  
 **IFRJ** — Técnico em Informática para Internet · 2022–2023, concluído
 
 ## Projetos
